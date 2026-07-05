@@ -6,7 +6,7 @@ bill with friends, and manage a packing list.
 ## Features
 
 - Calculate the total cost of your trip
-- Split the total cost evenly between freinds
+- Split the total cost evenly between friends
 - Add and remove items from a packing list
 
 ## Usage
